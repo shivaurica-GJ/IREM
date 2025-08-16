@@ -1,0 +1,31 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "The Art of Perfect Fit: Understanding Body Measurements",
+      "excerpt": "Learn the secrets behind achieving the perfect fit and why proper measurements are crucial for exceptional tailoring.",
+      "content": "<h2>The Foundation of Perfect Tailoring</h2><p>In my 15 years as a master tailor, I've learned that measurements are the blueprint of every exceptional garment.</p><h3>The Essential Measurements</h3><ul><li><strong>Chest:</strong> Measured at the fullest part with arms relaxed</li><li><strong>Waist:</strong> Taken at the natural waistline</li><li><strong>Hips:</strong> Measured at the widest point</li><li><strong>Shoulder Width:</strong> From shoulder bone to shoulder bone</li><li><strong>Sleeve Length:</strong> From shoulder to wrist bone</li></ul>",
+      "image": "G1.jpg",
+      "date": "March 15, 2024",
+      "readTime": "8 min read"
+    },
+    {
+      "id": "2",
+      "title": "Choosing the Right Fabric: A Complete Guide",
+      "excerpt": "Discover how to select the perfect fabric for your garment based on occasion, season, and personal style preferences.",
+      "content": "<h2>Fabric Selection Mastery</h2><p>Selecting fabric is like choosing the perfect ingredients for a gourmet meal.</p><h3>Fabric Types</h3><ul><li>Wool: Best for winter suits</li><li>Cotton: Ideal for summer shirts</li><li>Silk: Perfect for formal wear</li></ul>",
+      "image": "G2.jpg",
+      "date": "March 10, 2024",
+      "readTime": "10 min read"
+    },
+    {
+      "id": "3",
+      "title": "Bridal Wear Trends: Timeless Elegance Meets Modern Style",
+      "excerpt": "Explore the latest trends in bridal fashion and how to incorporate contemporary elements while maintaining classic beauty.",
+      "content": "<h2>2024 Bridal Trends</h2><p>Modern brides are blending tradition with contemporary flair.</p><h3>Popular Choices</h3><ul><li>Detachable sleeves</li><li>Illusion necklines</li><li>Sustainable fabrics</li></ul>",
+      "image": "G3.jpg",
+      "date": "March 5, 2024",
+      "readTime": "12 min read"
+    }
+  ]
+}
